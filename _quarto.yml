@@ -3,7 +3,7 @@ project:
   output-dir: docsqu
 
 website:
-  title: "AntNews"
+  title: "AntNews source"
   navbar:
     left:
       - href: index.qmd
