@@ -2,15 +2,36 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "AntNews",
+    "title": "Anthropologist Reads the News",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Check here for new posts"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site!!!sssxxx\n\n1+1\n\n[1] 2\n\n\ntest again"
+    "text": "This is a test page for a project"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Anthro Reads the News blog",
+    "section": "",
+    "text": "blog post title\n\n\n\nIntro\n\noverview\n\n\n\nblog post description (appears underneath the title in smaller text) which is included on the listing page\n\n\n\nMarc Kissel\n\n\nJan 1, 2027\n\n\n\n\n\n\n\n\n\n\n\n\n\nsecond\n\n\n\nIntro\n\noverview\n\n\n\nblog post description (appears underneath the title in smaller text) which is included on the listing page\n\n\n\nMarc Kissel\n\n\nJan 1, 2027\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/2027-01-01-welcome/index.html",
+    "href": "posts/2027-01-01-welcome/index.html",
+    "title": "blog post title",
+    "section": "",
+    "text": "Here is where I will start writing my actual blog post content…\n\n\n\nCitationBibTeX citation:@online{kissel2027,\n  author = {Kissel, Marc},\n  title = {Blog Post Title},\n  date = {2027-01-01},\n  url = {https://marckissel.github.io/posts/2027-01-01-welcome/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nKissel, Marc. 2027. “Blog Post Title.” January 1. https://marckissel.github.io/posts/2027-01-01-welcome/."
+  },
+  {
+    "objectID": "posts/2027-01-05-test/index.html",
+    "href": "posts/2027-01-05-test/index.html",
+    "title": "second",
+    "section": "",
+    "text": "second\n\n\n\nCitationBibTeX citation:@online{kissel2027,\n  author = {Kissel, Marc},\n  title = {Second},\n  date = {2027-01-01},\n  url = {https://marckissel.github.io/posts/2027-01-05-test/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nKissel, Marc. 2027. “Second.” January 1. https://marckissel.github.io/posts/2027-01-05-test/."
   }
 ]

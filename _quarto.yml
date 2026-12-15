@@ -3,20 +3,31 @@ project:
   output-dir: docs
 
 website:
-  title: "AntNews source!"
+  title: "Marc Kissel"
+  favicon: /imgs/mk.png
+  search:
+    location: navbar
+    type: overlay
+    keyboard-shortcut: ["?"]
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: " "
+        icon: house-door
+      - href: about.qmd
+        text: " "
+        icon: question
+      - href: posts.qmd
+        text: "Anthro Reads the News"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
+    backgroundcolor: "#eeffee"
+    fontcolor: "darkgreen"
+    linkcolor: "black"
+    mainfont: "monospace"
+    fontsize: 20px
+    theme: [cosmo, styles.scss]
 
 
 

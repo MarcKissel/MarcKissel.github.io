@@ -1,0 +1,12 @@
+---
+title: "blog post title"
+description: "blog post description (appears underneath the title in smaller text) which is included on the listing page"
+date: 01-01-2027
+categories: [Intro, overview]
+citation:
+  url: https://marckissel.github.io/posts/2027-01-01-welcome/
+image: Picture1.png
+draft: false
+---
+
+Here is where I will start writing my actual blog post content...

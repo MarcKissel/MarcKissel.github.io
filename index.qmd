@@ -1,8 +1,9 @@
 ---
-title: "AntNews"
+title: "Anthropologist Reads the News"
+about:
+    template: jolla
+    
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Check here for new posts
 

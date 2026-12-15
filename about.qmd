@@ -2,11 +2,4 @@
 title: "About"
 ---
 
-About this site!!!sssxxx
-
-```{r}
-1+1
-```
-
-
-test again
+This is a test page for a project
