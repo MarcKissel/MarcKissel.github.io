@@ -138,10 +138,12 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="Anthro Reads the News blog – Marc Kissel">
-<meta property="og:image" content="./posts/2027-01-01-welcome/Picture1.png">
+<meta property="og:image" content="https://marckissel.github.io/posts/2027-01-01-welcome/Picture1.png">
 <meta property="og:site_name" content="Marc Kissel">
+<meta property="og:image:height" content="280">
+<meta property="og:image:width" content="364">
 <meta name="twitter:title" content="Anthro Reads the News blog – Marc Kissel">
-<meta name="twitter:image" content="./posts/2027-01-01-welcome/Picture1.png">
+<meta name="twitter:image" content="https://marckissel.github.io/posts/2027-01-01-welcome/Picture1.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -174,6 +176,13 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link active" href="./posts.html" aria-current="page"> 
 <span class="menu-text">Anthro Reads the News</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -325,7 +334,7 @@ Jan 1, 2027
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/marckissel\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

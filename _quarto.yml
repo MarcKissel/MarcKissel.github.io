@@ -4,6 +4,8 @@ project:
 
 website:
   title: "Marc Kissel"
+  site-url: https://marckissel.github.io
+  description: "Anthro Reads the News"
   twitter-card: true
   open-graph: true
   favicon: /imgs/mk.png
@@ -22,6 +24,9 @@ website:
         icon: question
       - href: posts.qmd
         text: "Anthro Reads the News"
+    right:
+      - icon: rss
+        href: index.xml
 
 format:
   html:

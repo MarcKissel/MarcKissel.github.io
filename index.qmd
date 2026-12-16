@@ -1,8 +1,7 @@
 ---
 title: "Anthropologist Reads the News"
 about:
-    template: jolla
-    
+    template: jolla   
 ---
 
 [check here for new posts](https://marckissel.github.io/posts.html)
