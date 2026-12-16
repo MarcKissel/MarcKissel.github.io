@@ -1,20 +1,9 @@
 ---
 title: "second"
+draft: true
 description: "blog post description (appears underneath the title in smaller text) which is included on the listing page"
-date: 01-01-2027
+date: 01-05-2027
 categories: [Intro, overview]
 image: Picture1.png
-draft: true
-format:
-  html:
-    grid:
-      margin-width: 350px
-  pdf: default
-2reference-location: margin
-citation-location: margin
 ---
 
-hello is this me?
-[What is anthro]{.column-margin}
-
-or not

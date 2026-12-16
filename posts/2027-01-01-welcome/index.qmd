@@ -1,10 +1,10 @@
 ---
 title: "Welcome"
+draft: true
 description: "What's all this?"
 date: 01-01-2027
 categories: [Intro, overview]
 image: Picture1.png
-draft: true
 ---
 
 # Welcome!
