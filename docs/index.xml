@@ -12,10 +12,58 @@
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 10 Jan 2027 05:00:00 GMT</lastBuildDate>
 <item>
-  <title></title>
+  <title>third</title>
   <dc:creator>Marc Kissel</dc:creator>
   <link>https://marckissel.github.io/posts/2027-01-10/</link>
-  <description><![CDATA[ undefined ]]></description>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>second posts/2027-01-05-test/index.qmd</p>
+<p>FIRST VERSION</p>
+<p>In 1925 the New York Times <span class="citation" data-cites="DESCRIBESFUTUREMAN1925">(Times 1925)</span> interviewed Sir Arthur Keith, one of the most preeminent anthropologists of the time.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-DESCRIBESFUTUREMAN1925" class="csl-entry">
+Times, New York. 1925. <span>“<span>DESCRIBES FUTURE MAN</span>.; <span>Sir Arthur Keith Says He Will Have</span> "<span>A Lot</span> of <span>Animal</span>."”</span> <em>The New York Times</em>, January.
+</div></div><blockquote class="blockquote">
+<p>“Only once in a blue moon do you find an instance of a man using &gt;the full capacity of his brain, and, in fact, the bulk of us don’t &gt;need to use all our brain power. The modern newspaper is a very &gt;good index of man’s mind. The newspaper deliberately sets itself &gt;the task of suiting popular taste, and if you take a Sunday &gt;newspaper with a big circulation you get an idea of the proportion &gt;of man’s interest in intellectual matters as compared with human &gt;matters. Even the most intellectual paper does not give more than 3 &gt;per cent. of its space, I suppose, to intellectual matters. Sport, &gt;crime, sex, gambling, politics, &amp;c., fill the bulk of its columns. &gt;Even crossword puzzles I regard as an ebullition of an animal &gt;nature.”</p>
+</blockquote>
+<p>Why did he add the bit about crosswords? At the time they were fairly new, with the first crossword appearing December 21, 1913. Many thought that they were distractions and not appropriate for a newspaper. Oddly enough given its prominence today, the New York Times told its readers in 1924 that their popularity was a problem that psychologists need to solve:</p>
+<p>“Scarcely recovered from the form of temporary madness that made so many people pay enormous prices for mah Jong sets, about the same persons now are committing the same sinful waste in the utterly futile finding of words the letters of which will fit into a prearranged pattern, more or less complex. This is not a game at all, and it hardly can be called a sport; it merely is a new utilization of leisure by those for whom it otherwise would be empty and tedious. “ <span class="citation" data-cites="TOPICSTIMES1924">(<span>“<span>TOPICS OF THE TIMES</span>.”</span> 1924)</span>.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-TOPICSTIMES1924" class="csl-entry">
+<span>“<span>TOPICS OF THE TIMES</span>.”</span> 1924. <em>The New York Times</em>, November.
+</div><div id="ref-anslowWordleNewYork2022" class="csl-entry">
+Anslow, Louis. 2022. <span>“Wordle: <span>The New York Times</span> Hated Crossword Puzzles Before It Embraced Them.”</span> In <em>Big Think</em>.
+</div></div><p>As Louis Anslow notes, these puzzles were seen as a a national menace, with the Times of London arguing that crossword puzzles were “making devastating inroads on the working hours of every rank of society” <span class="citation" data-cites="anslowWordleNewYork2022">(Anslow 2022)</span>. Anslow uncovered an example of a wife taking her husband to court for staying in bed until 11 am working on crossword puzzles [i can’t find this cite and his cite isn’t specifc but this could be helpful place to look for this and other examples https://communicrossings.com/crosswords-1920s].</p>
+<p>ALSO</p>
+<p>Another example, also in the Times, notes that wives were getting cross (hahhaha) with their husbands for spending too much time on the puzzles and not spending time with them of their kids <span class="citation" data-cites="timesCROSSWORDMANIABREAKS1924">(Times 1924)</span>.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-timesCROSSWORDMANIABREAKS1924" class="csl-entry">
+Times, Special To The New York. 1924. <span>“<span>CROSSWORD MANIA BREAKS UP HOMES</span>.”</span> <em>The New York Times</em>, December, 8.
+</div></div><p>Now, though, they are serious business……</p>
+<p>in a 2025 retrospective, Nitsuh Abebe<span class="citation" data-cites="abebeWhat2025sNew2025">(Abebe 2025)</span> notes that historians would do well to try to understand that year by looking at the words appearing in the NY Times crossword that year. Words such as “ONLYFANS,” “FRIENDS WITH BENEFITS”, “ZOMBIE OFFICE” and “GIRL DAD” appearing and some such as “YEETS” and “SPAWN POINT,” making their debut in the puzzle (interestingly, it was also the first time that “MENOPAUSE” appeared )</p>
+
+
+
+<div class="no-row-height column-margin column-container"><div id="ref-abebeWhat2025sNew2025" class="csl-entry">
+Abebe, Nitsuh. 2025. <span>“What 2025’s <span>New Crossword Entries Tell Us About Ourselves</span>.”</span> <em>The New York Times</em>, December.
+</div></div>
+
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="list quarto-listing-default">
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kissel2027,
+  author = {Kissel, Marc},
+  title = {Third},
+  date = {2027-01-10},
+  url = {https://marckissel.github.io/posts/2027-01-05-test/},
+  langid = {en}
+}
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kissel2027" class="csl-entry quarto-appendix-citeas">
+Kissel, Marc. 2027. <span>“Third.”</span> January 10. <a href="https://marckissel.github.io/posts/2027-01-05-test/">https://marckissel.github.io/posts/2027-01-05-test/</a>.
+</div></div></section></div> ]]></description>
   <category>Intro</category>
   <category>overview</category>
   <guid>https://marckissel.github.io/posts/2027-01-10/</guid>
@@ -60,9 +108,15 @@
 <p>So these posts are an experiment in telling folks why anthropology is important. It also is serving as an attempt for me to work on a new class that I hope to propose at the 1000 level that would be a four-field introduction to anthropology.</p>
 
 
+
 </section>
 
- ]]></description>
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="list quarto-listing-default">
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div> ]]></description>
   <category>Intro</category>
   <category>overview</category>
   <guid>https://marckissel.github.io/posts/2027-01-01-welcome/</guid>
