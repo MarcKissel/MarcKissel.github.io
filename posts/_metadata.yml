@@ -9,3 +9,18 @@ title-block-banner: true
 author:
   - name: Marc Kissel
     url: https://anthro.appstate.edu/directory/dr-marc-kissel
+
+bibliography: references.bib
+
+
+#for tufte?
+#https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html
+
+
+format:
+  html:
+    grid:
+      margin-width: 350px
+  pdf: default
+2reference-location: margin
+citation-location: margin

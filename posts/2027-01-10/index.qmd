@@ -1,0 +1,42 @@
+---
+title: "third"
+description: "blog post description (appears underneath the title in smaller text) which is included on the listing page"
+date: 01-01-2027
+categories: [Intro, overview]
+citation:
+  url: https://marckissel.github.io/posts/2027-01-05-test/
+image: Picture1.png
+draft: true
+format:
+  html:
+    grid:
+      margin-width: 350px
+  pdf: default
+2reference-location: margin
+citation-location: margin
+---
+
+second
+posts/2027-01-05-test/index.qmd
+
+FIRST VERSION
+
+In 1925 the New York Times [@DESCRIBESFUTUREMAN1925] interviewed Sir Arthur Keith, one of the most preeminent anthropologists of the time. 
+
+>“Only once in a blue moon do you find an instance of a man using >the full capacity of his brain, and, in fact, the bulk of us don't >need to use all our brain power. The modern newspaper is a very >good index of man's mind. The newspaper deliberately sets itself >the task of suiting popular taste, and if you take a Sunday >newspaper with a big circulation you get an idea of the proportion >of man's interest in intellectual matters as compared with human >matters. Even the most intellectual paper does not give more than 3 >per cent. of its space, I suppose, to intellectual matters. Sport, >crime, sex, gambling, politics, &c., fill the bulk of its columns. >Even crossword puzzles I regard as an ebullition of an animal >nature."
+
+Why did he add the bit about crosswords? At the time they were fairly new, with the first crossword appearing December 21, 1913. Many thought that they were distractions and not appropriate for a newspaper. Oddly enough given its prominence today, the New York Times told its readers in 1924 that their popularity was a problem that psychologists need to solve:
+
+“Scarcely recovered from the form of temporary madness that made so many people pay enormous prices for mah Jong sets, about the same persons now are committing the same sinful waste in the utterly futile finding of words the letters of which will fit into a prearranged pattern, more or less complex. This is not a game at all, and it hardly can be called a sport; it merely is a new utilization of leisure by those for whom it otherwise would be empty and tedious. “ [@TOPICSTIMES1924].  
+
+As Louis Anslow notes, these puzzles were seen as a  a national menace, with the Times of London arguing that  crossword puzzles were “making devastating inroads on the working hours of every rank of society” [@anslowWordleNewYork2022]. Anslow uncovered an example of a wife taking her husband to court for staying in bed until 11 am working on crossword puzzles  [i can’t find this cite and his cite isn’t specifc but this could be helpful place to look for this and other examples https://communicrossings.com/crosswords-1920s]. 
+
+ALSO
+
+Another example, also in the Times, notes that wives were getting cross (hahhaha) with their husbands for spending too much time on the puzzles and not spending time with them of their kids [@timesCROSSWORDMANIABREAKS1924]. 
+
+Now, though, they are serious business...…
+
+in a 2025 retrospective, Nitsuh Abebe[@abebeWhat2025sNew2025] notes that historians would do well to try to understand that year by looking at the words appearing in the NY Times crossword that year. Words such as “ONLYFANS,”  “FRIENDS WITH BENEFITS”, “ZOMBIE OFFICE” and “GIRL DAD” appearing and some such as “YEETS” and “SPAWN POINT,” making their debut in the puzzle (interestingly, it was also the first time that “MENOPAUSE” appeared )
+
+  

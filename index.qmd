@@ -5,5 +5,5 @@ about:
     
 ---
 
-Check here for new posts
+[check here for new posts](https://marckissel.github.io/posts.html)
 

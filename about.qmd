@@ -1,5 +1,14 @@
 ---
-title: "About"
+title: "Marc Kissel"
+about:
+  template: jolla
+  links:
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/marckissel.bsky.social
+    - icon: github
+      text: Github
+      href: https://github.com/MarcKissel
 ---
 
-This is a test page for a project
+This is a test page for a project!!!

@@ -4,7 +4,10 @@ project:
 
 website:
   title: "Marc Kissel"
+  twitter-card: true
+  open-graph: true
   favicon: /imgs/mk.png
+  google-analytics: "G-FWHDVJEPM8"
   search:
     location: navbar
     type: overlay
@@ -22,7 +25,7 @@ website:
 
 format:
   html:
-    backgroundcolor: "#eeffee"
+    backgroundcolor: "#fffeee"
     fontcolor: "darkgreen"
     linkcolor: "black"
     mainfont: "monospace"
